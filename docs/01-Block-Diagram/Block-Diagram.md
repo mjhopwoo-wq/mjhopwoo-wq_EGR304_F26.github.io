@@ -9,6 +9,5 @@ tags:
 
 ## Block Diagram
 
-<img width="1219" height="657" alt="image" src="https://github.com/user-attachments/assets/e920c583-5f5f-4961-a455-87ef7dd907a1" />
-
+<img width="908" height="635" alt="image" src="https://github.com/user-attachments/assets/b78187a8-a623-4541-a26f-98ee84cfe87e" />
 
