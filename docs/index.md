@@ -5,13 +5,13 @@ tags:
 - tag2
 ---
 <center>
-<font size= "6">(Matthew Hopwood) Datasheet</font><br>
+<font size= "6">Matthew Hopwood's Datasheet</font><br>
 as part of<br>
 <font size= "8"> HaMaLoYa</font><br>
 for<br>
 <font size= "5"> Team 104 </font><br>
 
-**Submission: month, DD, YYYY**
+**Submission: 12, 07, 2026**
 </center>
 
 ## Introduction
