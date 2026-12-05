@@ -26,7 +26,7 @@
 
     
       
-        <title>Index - EGR 304 Matthew Hopwood Data Sheet</title>
+        <title>Hardware V2 - EGR 304 Matthew Hopwood Data Sheet</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#iteration" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -120,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Index
+              Hardware V2
             
           </span>
         </div>
@@ -846,6 +851,23 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#iteration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Iteration
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -867,7 +889,10 @@
   
 
 
-  <h1>Index</h1>
+  <h1>Hardware V2</h1>
+
+<h2 id="iteration">Iteration</h2>
+<p>Given an opportunity to improve upon my design I would change how I did footprints, redundancy, and per-fabrication testing. For all the footprints but one I had the right pitch for all my parts however I did not get the hole size right on some parts. I had wrongly assumed I could use one standard through hole size that worked for most components that I used. I was under this wrong impression because all of my parts do work in solder-less breadboards. However my barrel jack and fuse holder had pins that were too large for the holes I had used for their footprints. In order to remedy this I soldered 1x1 male headers to the pins for both of these components which ended up working. For the one component I did get the pitch wrong on was the 2x4 header to connect the boards. For this one I simply messed up when entering the correct values since I had to convert the inch measurements from my calipers into mm through a calculator which I ended up entering in wrong to KiCad. A possible fix to this problem aside from just making sure the measurements are correct is to have redundant features. This doesn't apply to the barrel jack and the fuse so much as the 2x4 pin header. For this one I should of had a backup header of a different size to make it easier and more professional. I still fixed this in my final PCB by just soldering in some male to male jumper wires which worked. Finally, it would have helped a lot to take advantage of testing some components before I had the PCB shipped off to be manufactured. This mostly showed up in my motor leads being too small to connect properly into the terminal for them. I found this out later when prototyping on my breadboard and ended up just soldering 1x1 male headers to the leads which worked out. Overall these improvements would have resulted in a more timely and professional level production for my PCB.  </p>
 
 
 
@@ -875,7 +900,8 @@
 
 
 
-
+  
+  
 
 
 
